@@ -1,8 +1,6 @@
 ## Install Tomcat 8 on Ubuntu 16.04
 [Updated: Apr 5, 2017, Created: Apr 2, 2017]
 
-Custom Search
-
 Ubuntu Java Linux 
 
 In this quick tutorial, we are going to install Tomcat 8 on Ubuntu 16.04.
@@ -10,8 +8,9 @@ In this quick tutorial, we are going to install Tomcat 8 on Ubuntu 16.04.
 To install Apache Tomcat, we need to have JRE installed already. Check out this quick walk-through if you have not installed JRE yet.
 
 To install Tomcat 8, first update the apt-get package lists:
-
+```
 $sudo apt-get update
+```
 Now install tomcat8 and tomcat8-admin:
 
 sudo apt-get install tomcat8
