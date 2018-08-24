@@ -61,3 +61,21 @@ Note that, if you want to use Tomcat docs and examples, you need to install the 
 ```
 sudo apt-get install tomcat8-docs tomcat8-examples
 ```
+
+Edit Memory Tomcat
+
+```
+sudo nano /etc/default/tomcat8
+```
+```
+#config from digital ocean
+JAVA_OPTS="-Djava.security.egd=file:/dev/./urandom -Djava.awt.headless=true -Xms3072m -Xmx3072m -XX:MaxPermSize=1536m -XX:+UseConcMarkSweepGC"
+```
+
+restart tomcat
+
+```
+sudo systemctl restart tomcat
+```
+
+
