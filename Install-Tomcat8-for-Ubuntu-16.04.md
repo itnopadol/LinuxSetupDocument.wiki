@@ -62,7 +62,7 @@ Note that, if you want to use Tomcat docs and examples, you need to install the 
 sudo apt-get install tomcat8-docs tomcat8-examples
 ```
 
-Edit Memory Tomcat
+Edit Memory Tomcat ถ้าต้องการเพิ่ม แรมให้กับ tomcat ให้ไวขึ้น กำหนดไว้ประมาณ 80% ของแรมเครื่อง ตัวอย่าง แรม 8 GB
 
 ```
 sudo nano /etc/default/tomcat8
